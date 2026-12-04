@@ -4,7 +4,7 @@ WK2-PM-FINAL-PENETRATION-TESTING-REPORT
 
 FOOTPRINTING AND NETWORK SCANNING PHASES
 
-Pentester Name : Patrick Isong
+Pentester Name :okeke emmanuel
 
 Date: 17 August 2026
 
